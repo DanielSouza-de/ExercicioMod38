@@ -1,0 +1,5 @@
+br\com\dsouza\model\Produto.class
+br\com\dsouza\controller\ProdutoController.class
+br\com\dsouza\repository\ProdutoRepository.class
+br\com\dsouza\service\ProdutoService.class
+br\com\dsouza\util\JPAUtil.class

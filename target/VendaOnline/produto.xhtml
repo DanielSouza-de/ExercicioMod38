@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+
+<h:head>
+    <title>Cadastro Produto</title>
+</h:head>
+
+<h:body>
+
+<h2>Cadastro Produto</h2>
+
+<h:form>
+
+    Nome:
+
+    <h:inputText
+        value="#{produtoController.produto.nome}" />
+
+    <br/><br/>
+
+    Preço:
+
+    <h:inputText
+        value="#{produtoController.produto.preco}" />
+
+    <br/><br/>
+
+    <h:commandButton
+        value="Salvar"
+        action="#{produtoController.salvar}" />
+
+</h:form>
+
+</h:body>
+
+</html>
